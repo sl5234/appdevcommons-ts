@@ -3,6 +3,14 @@
   "version": "0.1.0",
   "description": "Shared TypeScript runtime helpers for apps (TypeScript counterpart of appdevcommons)",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sl5234/appdevcommons-ts.git"
+  },
+  "homepage": "https://github.com/sl5234/appdevcommons-ts#readme",
+  "bugs": {
+    "url": "https://github.com/sl5234/appdevcommons-ts/issues"
+  },
   "type": "module",
   "exports": {
     ".": {
@@ -18,7 +26,8 @@
   },
   "scripts": {
     "build": "tsc",
-    "test": "tsc && node --test test/"
+    "test": "tsc && node --test test/",
+    "prepublishOnly": "npm test"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
