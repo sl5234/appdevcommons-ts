@@ -1,0 +1,27 @@
+{
+  "name": "appdevcommons-ts",
+  "version": "0.1.0",
+  "description": "Shared TypeScript runtime helpers for apps (TypeScript counterpart of appdevcommons)",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test test/"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
